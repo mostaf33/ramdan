@@ -1,0 +1,629 @@
+/* ================= Reset ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background-color: #0f172a;
+    color: #fff;
+    line-height: 1.6;
+    padding-top: 65px;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= Navbar ================= */
+header {
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 2rem;
+    border-radius: 0 0 20px 20;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #1f418c;
+}
+
+.logo {
+    font-size:1.5rem;
+    font-weight: bold;
+    color: #facc15;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.nav-toggle .bar {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 2px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 90px;
+    margin: auto;
+}
+
+.nav-menu li {
+    transition: 0.3s;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+    color: #facc15;
+}
+
+.nav-menu li:hover {
+    transform: scale(1.2);
+}
+/* ===== Dropdown ===== */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #1e293b;
+    list-style: none;
+    padding: 10px 0;
+    border-radius: 8px;
+    min-width: 200px;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.dropdown-menu li {
+    padding: 8px 15px;
+}
+
+.dropdown-menu li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    display: block;
+}
+
+.dropdown-menu li:hover {
+    background-color: #334155;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* ================= Hero ================= */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 4rem;
+    min-height: 90vh;
+    background-color: #222d47;
+    border-radius: 22px;
+    margin: 1rem;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: #facc15;
+    margin-bottom: 1rem;
+}
+
+.main-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.sub-text {
+    font-size: 1rem;
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-right: 5rem;
+}
+
+.btn {
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.primary {
+    background-color: #facc15;
+    color: #000;
+}
+
+.primary:hover {
+    background-color: #eab308;
+}
+
+.secondary {
+    border: 2px solid #facc15;
+    color: #facc15;
+}
+
+.secondary:hover {
+    background-color: #facc15;
+    color: #000;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.hero-image img {
+    max-width: 100%;
+    width: 400px;
+    animation: float 5s ease-in-out infinite;
+    transform-origin: top center; /* pivot أعلى الصورة للتأرجح */
+}
+
+@keyframes float {
+    0%   { transform: rotate(-10deg); }
+    25%  { transform: rotate(10deg); }
+    50%  { transform: rotate(-8deg); }
+    75%  { transform: rotate(8deg); }
+    100% { transform: rotate(-10deg); }
+}
+
+/* ================= Sections ================= */
+section {
+    padding: 6rem 2rem;
+    margin: 1rem;
+    border-radius: 22px;
+    background-color: #222d47;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #facc15;
+    margin-bottom: 3rem;
+}
+
+/* ================= Main Buttons ================= */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+}
+
+.nav-btn {
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background-color: #facc15;
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #eab308;
+}
+
+.section-subtitle {
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #facc15;
+}
+
+/* ================= Azkar ================= */
+.azkar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    justify-items: center;
+}
+
+.zekr-card {
+    background-color: #1e293b;
+    padding: 1.2rem;
+    border-radius: 12px;
+    width: 200px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.zekr-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.zekr-name {
+    font-size: 1rem;
+    margin-bottom: 0.7rem;
+    color: #facc15;
+}
+
+.zekr-count span {
+    font-weight: bold;
+    color: #22c55e;
+}
+
+.zekr-btn, .reset-btn, .duaa-btn, .duaa-reset-btn {
+    margin-top: 0.5rem;
+    padding: 0.5rem 0;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.zekr-btn, .duaa-btn {
+    background-color: #facc15;
+    color: #000;
+}
+
+.zekr-btn:hover, .duaa-btn:hover {
+    background-color: #eab308;
+}
+
+.reset-btn, .duaa-reset-btn {
+    background-color: #ef4444;
+    color: #fff;
+}
+
+.reset-btn:hover, .duaa-reset-btn:hover {
+    background-color: #dc2626;
+}
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #334155;
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background-color: #22c55e;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+/* ================= Ramadan Videos Section ================= */
+
+#vidou-duaa {
+    padding: 6rem 2rem;
+    margin: 1rem;
+    border-radius: 22px;
+    background-color: #222d47;
+    text-align: center;
+}
+
+#vidou-duaa h2 {
+    font-size: 2rem;
+    color: #facc15;
+    margin-bottom: 3rem;
+}
+
+/* Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* Card */
+.video-card {
+    background-color: #1e293b;
+    padding: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* Video */
+.video-card video {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    background-color: #000;
+}
+.video-share {
+    margin-top: 0.7rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.share-btn {
+    padding: 6px 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #fff;
+}
+
+.share-btn.whatsapp {
+    background-color: #25d366;
+}
+
+.share-btn.whatsapp:hover {
+    background-color: #1ebe57;
+}
+
+.share-btn.messenger {
+    background-color: #0084ff;
+}
+
+.share-btn.messenger:hover {
+    background-color: #006fd6;
+}
+/* Title */
+.video-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #facc15;
+    margin-bottom: 0.5rem;
+}
+
+
+/* ================= Tasbeeh ================= */
+#digital-tasbeeh {
+    position: relative;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.tasbeeh-count {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    color: #facc15;
+}
+
+.tasbeeh-circle {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 2rem auto;
+}
+
+.tasbeeh-bead {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: -250px 0;
+    transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    background: linear-gradient(145deg, #22c55e, #165e0f);
+    box-shadow: 0 0px 8px rgba(0,0,0,0.3);
+}
+
+.tasbeeh-bead.active {
+    background: linear-gradient(145deg, #facc15, #eab308);
+    transform: scale(1.4) rotate(0deg);
+    box-shadow: 0 0px 15px rgba(110, 93, 30, 0.8);
+}
+
+.tasbeeh-buttons button {
+    padding: 10px 25px;
+    margin: 0.5rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #facc15;
+    color: #000;
+    transition: 0.3s;
+}
+
+.tasbeeh-buttons button:hover {
+    background-color: #eab308;
+}
+
+/* ================= About Section ================= */
+#about-section p {
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+/* ================= Footer Updated ================= */
+
+.site-footer {
+    padding: 3rem 1rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #1e293b, #111827);
+    margin-top: 3rem;
+    border-top: 2px solid #facc15;
+}
+
+.footer-top h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+    color: #facc15;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.social {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #334155;
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.social:hover {
+    transform: translateY(-6px) scale(1.1);
+}
+
+/* ألوان المنصات */
+.facebook:hover { background-color: #1877f2; }
+.instagram:hover { background: linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7); }
+.tiktok:hover { background-color: #000; }
+.whatsapp:hover { background-color: #25d366; }
+
+.footer-bottom {
+    margin-top: 1.5rem;
+}
+
+.footer-image img {
+    width: 70px;
+    margin-bottom: 1rem;
+    animation: float 3s ease-in-out infinite;
+    transform-origin: top center;
+}
+
+@keyframes float {
+    0%   { transform: rotate(-8deg); }
+    50%  { transform: rotate(8deg); }
+    100% { transform: rotate(-8deg); }
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+/* Responsive Footer */
+@media (max-width: 576px) {
+    .footer-image img {
+        width: 60px;
+    }
+    footer .footer-content p {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* ================= Responsive ================= */
+@media (max-width: 992px){
+    .hero { flex-direction: column-reverse; padding: 2rem; }
+    .hero-image { margin-top: 1rem; }
+    .nav-menu {
+        flex-direction: column;
+        gap: 1rem;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        width: 200px;
+        background-color: #1f418c;
+        display: none;
+        padding: 1rem;
+        border-radius: 0 0 8px 8px;
+    }
+        .dropdown-menu {
+        position: static;
+        background: #16306b;
+        margin-top: 5px;
+    }
+    .nav-menu.active { display: flex; }
+    .nav-toggle { display: flex; }
+    .tasbeeh-circle { width: 220px; height: 220px; }
+    .tasbeeh-bead { width: 22px; height: 22px; transform-origin: -110px 0; }
+}
+
+@media (max-width: 576px){
+    .hero-text h1 { font-size: 2rem; }
+    .main-text { font-size: 1rem; }
+    .sub-text { font-size: 0.9rem; }
+    .tasbeeh-circle { width: 180px; height: 180px; }
+    .tasbeeh-bead { width: 18px; height: 18px; transform-origin: -90px 0; }
+    .nav-menu { width: 160px; top: 65px; }
+
+  #vidou-duaa {
+        padding: 4rem 1rem;
+    }
+
+    #vidou-duaa h2 {
+        font-size: 1.6rem;
+    }
+
+    .video-grid {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .video-name {
+        font-size: 0.9rem;
+    }
+}
+/* ================= End of CSS ================= */
